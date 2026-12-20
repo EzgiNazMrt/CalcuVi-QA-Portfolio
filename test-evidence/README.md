@@ -1,3 +1,5 @@
 # Test evidence
 
-No CalcuVi production evidence has been published yet. For each future evidence package, record the exact revision, environment, command, timestamp, results, limitations and redaction review. Do not upload secrets or personal information. Local practice results must be distinguished from product results.
+- [Product source and historical evidence](product-source-record.md): selected product test provenance and a historical CI/verification case with limitations.
+
+No raw private production logs or customer information are published. Product test excerpts are not run by this portfolio's current Python CI. Any future result must identify the revision, environment, command, outcome and limitations.

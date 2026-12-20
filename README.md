@@ -6,7 +6,7 @@ An evolving software quality engineering portfolio associated with [CalcuVi](htt
 
 - **Personal practice:** test code written by the portfolio owner during training, identified in each relevant file.
 - **AI-assisted:** examples, documentation or automation drafted with AI assistance. These are not represented as independently authored work.
-- **Product evidence:** only sanitized, reviewed and reproducible evidence may be published. No production test result is claimed by this starter.
+- **Product evidence:** only sanitized, reviewed and reproducible evidence may be published. Historical report claims and independently checked CI metadata are labeled separately; no fresh production test result is claimed.
 
 ## Repository map
 
@@ -16,14 +16,14 @@ An evolving software quality engineering portfolio associated with [CalcuVi](htt
 | [Test plans](docs/test-plans/README.md) | Template |
 | [Test design](docs/test-design/README.md) | Template |
 | [Python / pytest](tests/python/README.md) | Local practice example |
-| [TypeScript / Vitest](tests/typescript/README.md) | Planned |
-| [Playwright](tests/playwright/README.md) | Planned |
+| [TypeScript / Vitest](tests/typescript/README.md) | Selected real product test excerpts |
+| [Playwright](tests/playwright/README.md) | Product excerpts + portable adaptation (not run) |
 | [API testing](tests/api/README.md) | Planned |
 | [SQL testing](tests/sql/README.md) | Planned |
-| [Defect reports](defect-reports/README.md) | Template |
+| [Defect reports](defect-reports/README.md) | [Loan hydration case study](defect-reports/loan-hydration-case-study.md) |
 | [AI-assisted methodology](ai-assisted-testing/README.md) | Draft |
-| [Independent audits](independent-audits/README.md) | Template |
-| [Test evidence](test-evidence/README.md) | No product evidence yet |
+| [Independent audits](independent-audits/README.md) | [Historical GPA review](independent-audits/gpa-historical-review.md) |
+| [Test evidence](test-evidence/README.md) | Sanitized historical evidence |
 | [Certifications](certifications/README.md) | In preparation |
 
 ## Run the local practice tests
